@@ -1,1 +1,16 @@
+# Cache do Python
+__pycache__/
+*.pyc
 
+# Senhas e chaves
+secrets.py
+.env
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ZIP baixado do Wokwi
+*.zip
